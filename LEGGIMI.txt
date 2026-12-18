@@ -1,0 +1,31 @@
+MONITORAGGIO PRESSIONE ARTERIOSA - APP PER CELLULARE
+====================================================
+
+Questa cartella contiene l'app installabile (PWA). Per i dettagli vedi la
+"Guida all'app per cellulare" in PDF.
+
+PUBBLICARE (una volta sola, gratis con GitHub Pages)
+1. Crea un account su github.com.
+2. Crea un nuovo repository pubblico (es. "pressione").
+3. Carica TUTTO il contenuto di questa cartella (index.html,
+   manifest.webmanifest, sw.js, LEGGIMI.txt e la cartella icons):
+   index.html deve stare nella radice del repository.
+4. Settings > Pages > Source: "Deploy from a branch", branch "main",
+   cartella "/ (root)", Save.
+5. Dopo qualche minuto l'app è online all'indirizzo
+   https://NOMEUTENTE.github.io/NOMEREPOSITORY/
+
+INSTALLARE
+- Android: apri l'indirizzo con Chrome e premi "Installa"
+  (oppure menu > "Installa app").
+- iPhone: apri l'indirizzo con Safari > Condividi >
+  "Aggiungi alla schermata Home". Installa PRIMA di inserire dati:
+  su iPhone i dati di Safari e quelli dell'app installata sono separati.
+
+IMPORTANTE
+- Le misurazioni restano sul telefono, non sul sito.
+  Fai spesso "Salva su file" (Drive, iCloud, email).
+- Non caricare mai nel repository i file di salvataggio (.json/.csv).
+- Per aggiornare l'app: ricarica il nuovo index.html nel repository.
+  Se aggiungi file nuovi, elencali in sw.js e aumenta la versione
+  della riga  const CACHE = 'pressione-v1';
